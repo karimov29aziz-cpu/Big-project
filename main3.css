@@ -1,0 +1,357 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+img {
+    display: block;
+}
+
+a {
+    text-decoration-line: none;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-block: 0;
+}
+
+.container {
+    width: 1240px;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+
+.site-header {
+    
+    border: 2px solid #831FC1
+}
+
+.header-wrapper {
+    padding-top: 33px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+
+.head-header {
+    
+    display: flex;
+    align-items: center;
+    column-gap: 24px;
+    width: max-content;
+    
+}
+
+.head-link {
+    background-color: #831FC1;
+    padding: 7px 24px; 
+    border-radius: 7px;
+    color: white;
+}
+
+.heder-list {
+    
+    display: flex;
+    column-gap: 34px;
+}
+
+
+
+.header-item {
+    
+    
+    
+}
+
+.item-link {
+    
+    color: black;
+}
+
+
+.header-logo-link {
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+    color: #831FC1;
+    
+    
+}
+
+
+.section5 {
+    
+    
+    
+}
+
+.list-box {
+    
+    padding-block: 80px;
+}
+
+.section5-title-box {
+    
+    text-align: center;
+    
+}
+
+.section5-title-box-h2 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #831FC1;
+    
+}
+
+.section5-list {
+    
+    display: flex;
+    column-gap: 16px;
+    align-items: center;
+    width: 954px;
+    row-gap: 50px;
+}
+
+.section5-title-box-p {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #737373;
+    
+}
+
+.section5-item-title {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    
+    
+}
+
+.section5-img-box {
+    
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.section5-text-box {
+    
+    display: flex;
+    justify-content: space-between;
+}
+
+.section5-text-box-p {
+    
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-decoration: line-through;
+    
+}
+
+.section5-item-p {
+    
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    
+}
+
+.big-img2 {
+    
+    
+    
+}
+
+
+.the-biggest-img-box {
+    display: flex;
+    
+    
+}
+
+.list-box {
+    
+    padding-right:20px ;
+}
+
+
+.box1 {
+    width: 288px;
+    padding-top: 80px;
+    
+}
+
+.box1-item {
+    display: flex;
+    justify-content: space-between;
+}
+
+.number-img {
+
+    margin-inline: auto;
+}
+
+
+
+
+.input-section {
+ background-color:#370D51 ;
+ margin-block: 100px 20px;
+
+}
+
+
+.site-footer {
+    /* background-color: #370D51; */
+   
+}
+
+.footer-input-box {
+
+   
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.input-texts {
+    
+    width: 377px;
+}
+
+input {
+    width: 720px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+}
+
+.input-link {
+    padding: 11px 24px ;
+    background-color: #831FC1;
+    border-radius: 8px;
+    color: white;
+}
+
+.input-h3 {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #EAEAEA;
+    
+    
+}
+
+.input-p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #EAEAEA;
+    ;
+    
+    
+}
+
+
+.footer-big-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-mid-box {
+    
+    
+}
+
+.mini-box-title {
+    
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #831FC1;
+    
+}
+
+.footer-list {
+    
+    padding-top: 15px;
+}
+
+.footer-item {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #2A2A2A;
+}
+
+.footer-text-box {
+    width: 340px;
+    
+}
+
+.footer-site-logo {
+    
+    
+}
+
+.footer-text-box-p {
+    
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #2A2A2A;
+}
+
+.text-box-link {
+
+    color: #831FC1;
+}
+
+.footer-img-box {
+
+
+}
+
+.big-img-box {
+
+display: flex;
+justify-content: space-between;
+}
+
+.img-list {
+display: flex;
+padding-block: 24px;
+column-gap: 32px;
+}
+
+.img-item {
+
+
+}
