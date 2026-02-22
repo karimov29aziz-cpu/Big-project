@@ -178,6 +178,7 @@ ul {
 .laptop-title {
     
     text-align: center;
+    color: #831FC1;
 }
 
 .info {
@@ -475,4 +476,23 @@ input {
     background-color: #FFDADA;
     padding: 8px;
     color: #953232;
+}
+
+
+.list-box-p {
+
+text-align: center;
+}
+
+.list-box-title {
+
+    text-align: center;
+     color: #831FC1;
+}
+
+.list-title-box {
+
+    padding-block: 24px 40px;
+   
+    color: #737373;
 }

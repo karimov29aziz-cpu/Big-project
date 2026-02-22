@@ -372,7 +372,7 @@ ul {
 
 .section5 {
     
-    
+    margin-block: 80px;
     
 }
 
@@ -421,7 +421,8 @@ ul {
 .section5-img-box {
     
     display: flex;
-    justify-content: space-between;
+    justify-content: space-between ;
+    
 }
 
 
@@ -795,3 +796,8 @@ column-gap: 32px;
 
 
 }
+
+
+
+
+
